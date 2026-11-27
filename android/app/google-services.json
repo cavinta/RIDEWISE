@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "268616548096",
+    "project_id": "project-practice-56628",
+    "storage_bucket": "project-practice-56628.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:268616548096:android:f01a6070eebbed81abfde5",
+        "android_client_info": {
+          "package_name": "com.example.dbconnect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4KtWdhqEk2YS2qz-zYo1YGj3gtxfzIQ4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:268616548096:android:8d0d22ffea3a3eaeabfde5",
+        "android_client_info": {
+          "package_name": "com.example.ridee"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4KtWdhqEk2YS2qz-zYo1YGj3gtxfzIQ4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

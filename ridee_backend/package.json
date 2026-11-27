@@ -1,0 +1,19 @@
+{
+  "name": "ridee_backend",
+  "version": "1.0.0",
+  "description": "Backend for RideWise cycling app",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-rekognition": "^3.454.0",
+    "axios": "^1.21.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.18.2",
+    "form-data": "^4.0.6",
+    "multer": "^2.5.0",
+    "pg": "^8.11.3"
+  }
+}
